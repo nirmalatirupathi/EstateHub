@@ -1,0 +1,13 @@
+User-agent: *
+Allow: /
+Disallow: /dashboard
+Disallow: /my-properties
+Disallow: /my-appointments
+Disallow: /profile
+Disallow: /login
+Disallow: /register
+Disallow: /forgot-password
+Disallow: /reset-password
+Disallow: /properties/new
+Disallow: /properties/*/edit
+# SITEMAP_DIRECTIVE
