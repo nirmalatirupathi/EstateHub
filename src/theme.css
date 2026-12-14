@@ -1,0 +1,43 @@
+:root {
+  --estatehub-navy: #1d3040;
+  --estatehub-navy-hover: #263e50;
+  --estatehub-champagne: #b89a63;
+  --estatehub-warm-white: #f8f7f3;
+}
+
+.app-shell, .market-shell { background: var(--estatehub-warm-white); }
+.brand, .market-account, .header-nav a:hover, .market-nav a:hover { color: var(--estatehub-navy); }
+.brand-mark { background: var(--estatehub-navy); }
+.market-nav .market-list-link, .market-account, .mobile-header-cta { color: var(--estatehub-navy); }
+.listing-hero-copy h1 { color: var(--estatehub-navy); }
+.listing-hero-copy h1 em { color: var(--estatehub-champagne); }
+.property-card-price, .details-price, .property-card-title:hover, .back-to-list:hover { color: var(--estatehub-navy); }
+.submit-button, .search-button, .filter-apply, .primary-property-button,
+.appointment-primary-button, .book-visit-button, .contact-owner {
+  border-color: var(--estatehub-navy);
+  background: var(--estatehub-navy);
+}
+.submit-button:hover:not(:disabled), .search-button:hover, .filter-apply:hover,
+.primary-property-button:hover, .appointment-primary-button:hover, .book-visit-button:hover {
+  border-color: var(--estatehub-navy-hover);
+  background: var(--estatehub-navy-hover);
+}
+.form-options a, .switch-form a, .property-manage-actions a,
+.appointment-text-button, .appointment-text-link, .managed-property-actions a,
+.dashboard-section-heading > a { color: var(--estatehub-navy); }
+.input-shell:focus-within, .filter-fields input:focus, .filter-fields select:focus,
+.property-form input:focus, .property-form textarea:focus, .property-form select:focus,
+.visit-form input:focus {
+  border-color: var(--estatehub-champagne);
+  box-shadow: 0 0 0 3px rgba(184, 154, 99, .12);
+}
+button:focus-visible, a:focus-visible, input:focus-visible,
+.amenity-options input:focus-visible + span {
+  outline-color: var(--estatehub-champagne);
+}
+.details-heading > div:first-child > .listing-pill {
+  color: var(--estatehub-navy);
+  background: #f3eee3;
+}
+.gallery-thumbs button.active { border-color: var(--estatehub-champagne); }
+::selection { background: var(--estatehub-navy); }
